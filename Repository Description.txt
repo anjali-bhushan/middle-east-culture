@@ -1,0 +1,41 @@
+MIDDLE EAST CULTURE DASHBOARD: GITHUB "ABOUT" DETAILS
+Repository: github.com/anjali-bhushan/middle-east-culture
+
+------------------------------------------------------------
+DESCRIPTION (pick one, paste into the "About" box)
+------------------------------------------------------------
+
+Option 1 (short):
+Interactive dashboard exploring the cultures of the Middle East: countries, languages, history, food, music, art, architecture, festivals and etiquette.
+
+Option 2 (detailed):
+A single-page interactive dashboard on Middle Eastern culture. Explore 16 countries by sub-region, population and language charts, a timeline of civilisations, food, music, calligraphy, literature, architecture, festivals and etiquette, plus a quiz. Built with HTML, CSS and JavaScript.
+
+Option 3 (portfolio-style):
+Data-driven cultural dashboard of the Middle East with interactive filters, charts, a civilisation timeline and a quiz. Pure HTML/CSS/JS, hosted on GitHub Pages.
+
+------------------------------------------------------------
+WEBSITE
+------------------------------------------------------------
+https://anjali-bhushan.github.io/middle-east-culture/
+(Or tick "Use your GitHub Pages website".)
+
+------------------------------------------------------------
+TOPICS (add one at a time)
+------------------------------------------------------------
+dashboard
+data-visualization
+middle-east
+culture
+javascript
+html-css
+github-pages
+interactive
+
+------------------------------------------------------------
+HOW TO ADD
+------------------------------------------------------------
+1. Open the repository's main page (Code tab).
+2. Click the gear icon next to "About" on the right.
+3. Paste a description, add the website and topics.
+4. Click "Save changes".
